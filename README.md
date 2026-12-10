@@ -45,13 +45,14 @@ If you find any of these useful, a ⭐ on GitHub is always welcome.
 </details>
 
 <details>
-<summary><b><a href="https://github.com/facelessuser/pymdown-extensions/commits?author=joapuiib"><code>facelessuser/pymdown-extensions</code></a></b>: 3 merged PRs · 2 discussions</summary>
+<summary><b><a href="https://github.com/facelessuser/pymdown-extensions/commits?author=joapuiib"><code>facelessuser/pymdown-extensions</code></a></b>: 4 merged PRs · 2 discussions</summary>
 
 **Merged PRs**
 
 - [#2464](https://github.com/facelessuser/pymdown-extensions/pull/2464) Fancylist class fix
 - [#2494](https://github.com/facelessuser/pymdown-extensions/pull/2494) Block caption tests
 - [#3040](https://github.com/facelessuser/pymdown-extensions/pull/3040) Overridable snippet parsing
+- [#3093](https://github.com/facelessuser/pymdown-extensions/pull/3093) Nested blocks in lists fix
 
 **Discussions**
 
